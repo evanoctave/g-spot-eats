@@ -45,3 +45,8 @@ example
 # Agent workspaces
 .worktrees/
 .superpowers/
+
+# env
+.env
+.env.*
+!.env.example
